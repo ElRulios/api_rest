@@ -70,6 +70,7 @@ class ProductController {
             $this->product->id = $data->id;
             $this->product->nombre = $data->nombre ?? null;
             $this->product->descripcion = $data->descripcion ?? null;
+            $this->product->precio = $data->precio ?? null;
 
             if ($this->product->update()) {
                 http_response_code(200);

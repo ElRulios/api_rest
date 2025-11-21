@@ -46,10 +46,12 @@ class Product {
         $this->nombre = htmlspecialchars(strip_tags($this->nombre));
         $this->descripcion = htmlspecialchars(strip_tags($this->descripcion));
         $this->id = htmlspecialchars(strip_tags($this->id));
+        $this->precio = htmlspecialchars(strip_tags($this->precio));
 
         $stmt->bindParam(":nombre", $this->nombre);
         $stmt->bindParam(":descripcion", $this->descripcion);
         $stmt->bindParam(":id", $this->id);
+        $stmt->bindParam(":precio", $this->precio);
 
         if ($stmt->execute()) {
             return true;
